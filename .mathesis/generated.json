@@ -22,10 +22,10 @@
   "generator_version": "0.1.0",
   "sha256": {
     "CHANGELOG.md": "7bcb961a84384540dc0c2b14766ce9f2c4f421485ae0db11bdeab26fc34248a0",
-    "CITATION.cff": "0adbb1005ba1df25d6fa25031623dcd4f9701508450d8f0696fce0ed35744062",
+    "CITATION.cff": "b23ce0c886fedff128b245c541bd0ed0ca8aed7109246f12771a512d13ff6b50",
     "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "59807f283048ddef04f88e295dc97f04ccbcadb2d9bf0d866665bcbcca7aa4e6",
+    "README.md": "8bb6c6eee9030f86cb471a5add3bb2908da3043bf063a92f0f134a34bdf00f0f",
     "formalization/nodes.json": "b3eb3a8ce7cf61e56e35f93add236ffc93dc54da666ecb200b9a1daec0f8ba5a",
     "manuscript/nambu-remark77/MANIFEST.sha256": "60399c9308c09d51838b14fe81e02616b9378f575c98ca9ab26d7c5c4d36fc0b",
     "manuscript/nambu-remark77/README.md": "5f6a537f28b9f8e6e8da270c9ca7418ac8e734ec597de088058b86747c99104f",
@@ -36,9 +36,9 @@
     "manuscript/nambu-remark77/requirements.txt": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94",
     "manuscript/nambu-remark77/verification.json": "575c13d904813a28086e261289448b512b33ae131588e4277eb40d9f4cf139d5",
     "manuscript/nambu-remark77/verify.py": "71c6566f38bcc5ae5e7e6c27f353f2d04af2ca0995e21bb2f9f92742087dde30",
-    "paper.json": "8332bec236ad6cc0b88029d0ba9e54f90feccfcb09f3c3b778743d19d66a5718",
+    "paper.json": "511dd5862b52e93da6c5cbc0418004f953b4fe0b012f158fbb3273d6e63a4b9d",
     "paper.pdf": "1148156bbf783984c97bc9ab7a37fe36c4abc9b89beb1e5842150472b8f33be3",
     "source.archive": "b705dcdb9ea61f56dad2c5962df599027b4a80ca3a41428d18522ec282f90e5e"
   },
-  "snapshot_identity": "4129e9722e0dc15aca1435a147843b59b799bda112469cf92ea09fdb84ec53dd"
+  "snapshot_identity": "aac21aafe67a5583e322949f9e2a077f87ce2dc64b3d13e9c77af3199d285ab1"
 }
