@@ -1,0 +1,321 @@
+                      Graﬀeo–Gubbiotti, Remark 7.7
+                           arXiv:2301.09129v2, pp. 35–37
+                  Nambu conjugacy and the twelve-plane conﬁguration
+
+                                         Haobo Ma∗              Wenlin Zhang†
+
+                                                November 3, 2026
+
+
+                                                    Abstract
+              We resolve Graﬀeo–Gubbiotti’s Remark 7.7 (arXiv:2301.09129v2, pp. 35–37) for
+          quadratic Nambu maps with a positive-deﬁnite ﬁrst form and simple generalized spectrum.
+          Simultaneous congruence reduces the vector ﬁeld to an Euler top, and an explicit four-
+          dimensional linear change conjugates its Kahan–Hirota–Kimura map to (2I4 − 11T ) ◦ C,
+          where C is the standard cubic Cremona map. The argument also allows a symmetric
+          second Hamiltonian and every nonzero step. It gives the square factors in (7.15) and an
+          explicit answer to the twelve-plane incidence question following (7.23): each of the eight
+          base points lies on six planes, each plane contains four points, and the conjugator sends the
+          points to the two normal-form tetrahedra. We also treat regular complex pencils with three
+          distinct projective roots and determine the linear degree growth when two real generalized
+          eigenvalues coincide.
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+
+1        Statement and normalization
+Graﬀeo–Gubbiotti, Remark 7.7, arXiv:2301.09129v2, pp. 35–37 [1], asks for projective conju-
+gacy of the quadratic Nambu Kahan–Hirota–Kimura map to type (A)-(i), and for the arrange-
+ment of eight points on twelve planes. Both follow from the explicit conjugator below. The
+authors’ earlier version 1, Remark 7.7, pp. 34–35, already describes the Nambu–Euler class
+identiﬁcation through singularity patterns; version 2 isolates the conjugacy conjecture and
+the incidence question. Their Lemma 2.6 and Corollary 2.9 prove the Euler-top factorization
+and conjugacy. Celledoni et al. [2, Proposition 5] establish the Nambu integrals underlying
+the net (7.16). Related constructions of three-dimensional QRT maps use pairs of pencils of
+quadrics [3, Sections 3–5]; here a constant simultaneous congruence and a cubic identity give
+the conjugator.
+    Let A, B be real symmetric 3 × 3 matrices, set H1 (x) = xT Ax, H2 (x) = xT Bx, and put
+             f (x) = ∇H1 (x) × ∇H2 (x) = 4(Ax × Bx),                    L(x)v = Ax × Bv + Av × Bx.
+Thus Df (x) = 4L(x). For X = (x, w) ∈ C4 and real h ̸= 0, deﬁne the cubic lift
+                                                                    (                            )
+                     M (X) = wI3 − 2hL(x),              Fh (X) = adj(M (X))x, det M (X) .                 (1)
+On w = 1, this represents (I3 − h2 Df (x))−1 x, the Kahan map: its polarized equation is x′ − x =
+h        ′
+2 Df (x)x because f is homogeneous quadratic. This also agrees with [1, (2.2)–(2.3)]. Write
+
+                       C(Y ) = (Y2 Y3 Y4 , Y1 Y3 Y4 , Y1 Y2 Y4 , Y1 Y2 Y3 ),   G = 2I4 − 11T ,
+where 1 = (1, 1, 1, 1)T ; then G2 = 4I4 and det G = −16.
+    ∗
+        ChronoAI Pte Ltd, Singapore.
+    †
+        National University of Singapore; ChronoAI Pte Ltd, Singapore.
+
+
+                                                            1
+Theorem 1. Suppose A is positive deﬁnite, B is symmetric, and
+
+                                 rank(B − tA) ≥ 2          for every t ∈ R.                     (2)
+
+For every real h ̸= 0, there is U ∈ GL4 (C) such that
+
+                               U Fh (X) = − 18 GC(U X)               (X ∈ C4 ).                 (3)
+
+Consequently [Fh ] is projectively conjugate to [GC]. In particular the positive-deﬁnite case of
+Remark 7.7 with simple generalized spectrum is of type (A)-(i).
+
+
+2    An explicit conjugator
+Choose an orthogonal eigenbasis Q of the real symmetric matrix A−1/2 BA−1/2 and set P =
+A−1/2 Q. Then
+
+                 P T AP = I3 ,         P T BP = diag(µ1 , µ2 , µ3 ),        d = det P ̸= 0.
+
+Congruence preserves rank, so (2) is equivalent to pairwise distinct µi : the rank of diag(µi − t)
+is the number of nonzero diagonal entries. Put
+                         4                           4                          4
+                  a1 =     (µ3 − µ2 ),        a2 =     (µ1 − µ3 ),       a3 =     (µ2 − µ1 ).   (4)
+                         d                           d                          d
+All three coeﬃcients are nonzero. The identity
+
+                                  (P −T u) × (P −T v) = d−1 P (u × v)                           (5)
+
+follows by pairing both sides with P −T z and using the determinant formula for the scalar triple
+product. Since AP = P −T and BP = P −T diag(µi ), substitution of x = P y gives
+
+                           P −1 f (P y) = (a1 y2 y3 , a2 y1 y3 , a3 y1 y2 ) =: e(y).
+
+Diﬀerentiation gives Df (P y)P = P De(y). With R = diag(P, 1) and
+                                   (                                                   )
+                     Eh (y, w) = adj(wI3 − h2 De(y))y, det(wI3 − h2 De(y)) ,
+
+conjugation of the matrix in (1) therefore gives the polynomial identity
+
+                                            Fh (RZ) = REh (Z).                                  (6)
+
+Here determinant and adjugate commute with similarity, including at singular matrices; the
+latter identity follows ﬁrst for invertible matrices and then as a polynomial identity.
+    Choose complex square roots α2 = a1 , β 2 = a2 , γ 2 = a3 , and set
+                                                                          
+                                      −βγh −αγh αβh −2
+                                     βγh −αγh −αβh −2
+                                                     
+                                 T =                 .                                        (7)
+                                    −βγh αγh −αβh −2
+                                      βγh  αγh  αβh −2
+
+Its determinant is 32α2 β 2 γ 2 h3 ̸= 0. The Euler identity is
+
+                                           T Eh (Z) = − 81 GC(T Z).                             (8)
+
+
+
+
+                                                       2
+For completeness, the following quartic calculation proves this identity with the normalization
+used here. Set
+                                                                                          
+                                                                      −1 −1 1 1
+                                                                     1 −1 −1 1
+                                                                               
+           q = (r, s, t, v) = (hβγy1 , hαγy2 , hαβy3 , −2w),     J =           .
+                                                                    −1 1 −1 1
+                                                                      1  1  1 1
+
+Then T Z = Jq, J T J = 4I4 , and GJ = 2JD0 for D0 = diag(1, 1, 1, −1). Expansion of the 3 × 3
+adjugate shows that the corresponding scaled output of Eh is q ′ = 14 (pr , ps , pt , pv ), where
+
+                                  pr = r(v 2 + s2 + t2 − r2 ) − 2stv,
+                                  ps = s(v 2 + r2 + t2 − s2 ) − 2rtv,
+                                  pt = t(v 2 + r2 + s2 − t2 ) − 2rsv,
+                                  pv = v 3 − v(r2 + s2 + t2 ) + 2rst.
+
+To check the grouping of the cubic terms, write π(Y ) = Y1 Y2 Y3 Y4 . Multiplying the four linear
+forms in Jq gives
+
+        π(Jq) = r4 + s4 + t4 + v 4 − 2(r2 s2 + r2 t2 + s2 t2 + r2 v 2 + s2 v 2 + t2 v 2 ) + 8rstv.
+
+Taking its gradient yields J T C(Jq) = −16D0 q ′ . Hence J T GC(Jq) = −32q ′ , and multiplication
+by J/4 gives Jq ′ = −GC(Jq)/8, proving (8). Finally, take U = T R−1 and apply (8) to
+Z = R−1 X in (6). This proves Theorem 1, including the homogeneous identity at every X,
+not just on the aﬃne domain.
+
+
+3    Consequences at the posing source
+Corollary 2. Under the hypotheses of Theorem 1, the degree-eight factors in [1, (7.15)] are
+squares of products of four distinct linear forms. The indeterminacy loci of the map and its
+inverse are each six lines forming the edges of a tetrahedron. The degree of its nth iterate is
+2n2 + 1.
+
+Proof. The matrices above obey T−h = −GTh /2, and therefore U−h = −GUh /2. Writing
+U = Uh , (3) at both signs of h gives
+
+                           Fh = − 18 U −1 GCU,                  1 −1
+                                                        F−h = − 32 U CGU.
+
+Since C(C(Y )) = π(Y )2 Y and C(cY ) = c3 C(Y ), composition yields
+
+                                    π(U X)2                              π(GU X)2
+                  F−h (Fh (X)) =            X,          Fh (F−h (X)) =            X.                 (9)
+                                      256                                  65536
+Invertibility of U and GU makes the four factors in each product distinct. The base locus of
+C is the union of the six lines Yi = Yj = 0 (i < j). Thus the two base loci are the inverse
+images of these lines under U and GU , respectively; this transports [1, Remark 2.8]. Finally,
+degree is preserved by projective conjugacy, so the type (A) degree formula in [1, Proposition
+5.3] applies.
+
+Corollary 3. The net in [1, (7.16)], with H3 (x) = xT A adj(B)Ax, has eight distinct base
+points.
+
+
+
+
+                                                    3
+Proof. The base equations are H1 = H2 = w2 + 4h2 H3 = 0. In x = P y coordinates, adjugate
+congruence gives
+                 ∑                   ∑                         ∑
+          H1 =        yi2 ,   H2 =       µi yi2 ,   H3 = d−2        µj µk yi2   ({i, j, k} = {1, 2, 3}).
+                 i                   i                          i
+
+Put b = (µ2 − µ3 , µ3 − µ1 , µ1 − µ2 ) and ∆ = (µ1 − µ2 )(µ1 − µ3 )(µ2 − µ3 ). The ﬁrst two equations
+                                           ∑
+force (y12 , y22 , y32 ) = λb; the identity i µj µk bi = ∆ then gives w2 = −4h2 d−2 λ∆. Here λ ̸= 0,
+since λ = 0 would force all four homogeneous coordinates to vanish. All bi and ∆ are nonzero.
+After projective rescaling to λ = 1, there are sixteen choices of square roots, identiﬁed in
+pairs by simultaneous sign reversal. These are eight distinct points. They are reduced: on the
+locus of nonzero coordinates, coordinatewise squaring has invertible diﬀerential, and the three
+equations in the squares are independent linear equations.
+
+Corollary 4. Under the hypotheses of Theorem 1, the net (7.16) has exactly six reducible
+members, each a pair of distinct planes. In suitable coordinates v = (v1 , v2 , v3 , v4 ), they are
+
+                               (vi − vj )(vi + vj ) = 0        (1 ≤ i < j ≤ 4),
+
+and the base points are pϵ = [ϵ1 : ϵ2 : ϵ3 : 1], ϵi ∈ {1, −1}. Each point lies on six of the twelve
+distinct planes, and each plane contains four of the eight points. More precisely, with ϵ4 = 1,
+
+                                 pϵ ∈ {vi − σvj = 0}         ⇐⇒        σ = ϵi ϵj .
+
+The conjugator U sends the base-point set to {[ei ], [Gei ] : 1 ≤ i ≤ 4}, where ei are the coordinate
+vectors.
+
+Proof. Let c = 4h2 /d2 and use b, ∆ from Corollary 3. Choose s2i = bi and s24 = −c∆, and put
+vi = yi /si and v4 = w/s4 . The net becomes the full three-dimensional vector space of diagonal
+          ∑               ∑
+quadrics 4i=1 ki vi2 with i ki = 0: the three generators are independent and vanish at all sign
+vectors. A nonzero diagonal quadric is reducible over C precisely when it has rank at most two.
+                           ∑
+Rank one is excluded by ki = 0; rank two forces exactly two nonzero coeﬃcients ki = −kj .
+This proves the six-member description and distinctness of all twelve planes. The displayed
+incidence rule gives four points per plane and one plane per coordinate pair at each point.
+    For explicit members in the y, w coordinates, for each {i, j, k} = {1, 2, 3} take
+
+                     (µj − µi )yj2 + (µk − µi )yk2 ,        w2 + c(µi − µj )(µi − µk )yi2 .
+
+Their net parameters are respectively [−µi : 1 : 0] and [−cµi (µj + µk ) : cµi : 1]. These provide
+the six members in [1, (7.20)–(7.23)] without choosing a parameter chart that can vanish at
+diagonal forms.
+    Finally ai = −4bi /d and b1 b2 b3 = −∆ show that the scaled coordinates q in Section 2
+satisfy q12 = q22 = q32 = q42 ̸= 0 at each base point. The eight projective sign vectors split into
+four even-parity and four odd-parity classes. Multiplication by J sends the former to [ei ] and
+the latter to [Gei ], as follows by multiplying its four rows by each sign vector. Since U X = Jq,
+this proves the last assertion and answers the incidence question on p. 37 of [1].
+
+
+4    Extensions and collisions
+Corollary 5. For complex symmetric A, B, suppose the binary cubic det(sA + tB) has three
+distinct roots in P1 (C). Then, for every h ∈ C∗ , the Nambu Kahan map is projectively conjugate
+to [GC].
+
+
+
+                                                        4
+Proof. First suppose A is invertible and A−1 B has three distinct eigenvalues. The eigenvectors
+form a basis and are orthogonal for the nondegenerate bilinear form uT Av: if their eigenvalues
+are µi ̸= µj , symmetry gives (µi −µj )uTi Auj = 0. None has zero self-pairing, since it would then
+be orthogonal to the whole basis and lie in the radical of A. Scaling them gives P T AP = I,
+P T BP = diag(µi ) over C. All identities in Section 2 apply unchanged, proving the assertion.
+In general choose an invertible member A′ = pA + qB and an independent B ′ = rA + sB, with
+δ = ps − qr ̸= 0. Such an A′ exists because the binary determinant is nonzero. The three
+projective roots remain distinct after this parameter change, so A′−1 B ′ has simple spectrum.
+The Nambu vector ﬁeld of (A′ , B ′ ) is δ times that of (A, B). Its Kahan map at step h/δ is
+therefore exactly the original map at step h; the ﬁrst case applies.
+
+Corollary 6. Let A > 0 and B = B T be real, and let h ̸= 0. For n ≥ 0, the degrees of the
+iterates are 2n2 + 1 for three distinct generalized eigenvalues, 2n + 1 for exactly two distinct
+generalized eigenvalues, and 1 when all three coincide. All these maps have dynamical degree
+one and algebraic entropy zero.
+
+Proof. The ﬁrst case is Corollary 2. In the second, order the eigenvalues so that µ2 = µ3 ̸= µ1 .
+Simultaneous congruence still gives the Euler ﬁeld (0, ay1 y3 , −ay1 y2 ) with a = 4(µ1 −µ2 )/d ̸= 0.
+Put z+ = y2 + iy3 , z− = y2 − iy3 and L± = w ± ihay1 /2. The polarized equations give y1′ = y1
+on w = 1, and z+ ′ = (L /L )z , z ′ = (L /L )z . Thus, in coordinates [y : z : z : w], the
+                       −    + +     −       +    − −                             1   +   −
+nth iterate has lift      (                                           n)
+                            y1 (L+ L− )n , z+ L2n      2n
+                                               − , z− L+ , w(L+ L− ) .
+
+For n ≥ 1 these degree-2n+1 polynomials have no common factor: L+ , L− are distinct, and the
+second and third entries omit opposite factors; their other possible common factors are excluded
+by the ﬁrst and fourth entries. For n = 0 the map is the identity. If all eigenvalues coincide,
+B = µA, so the vector ﬁeld vanishes. Finally all three degree laws have limn→∞ (deg F n )1/n =
+1.
+
+    This covers the semisimple collisions in the positive-deﬁnite family mentioned in [1, Sec-
+tion 8]. Singular pencils, nonsemisimple collisions, and the separate map θ in (8.5)–(8.7) remain
+diﬀerent questions.
+
+  Source item in [1]          Coverage
+  Remark 7.7                  Proved: Theorem 1; extended to regular simple complex pencils in
+                              Corollary 5.
+  (7.15)                      Proved: exact square factors in (9).
+  (7.16)                      Proved: eight reduced base points (Corollary 3); the eight-point as-
+                              sertion is already in [1], p. 36.
+  (7.20)–(7.23); p. 37        Proved: six reducible quadrics and twelve-plane incidence, Corol-
+                              lary 4; the six-member assertion is already in [1].
+  Lemma 2.6; Corollary 2.9;   Prior proof cited: Euler factorization and conjugacy, tetrahedra,
+  Remark 2.8; Proposition     quadratic degree law; transported here.
+  5.3
+  (7.14); [2, Prop. 5]        Prior proof cited: modiﬁed Nambu integrals.
+  Section 8: collisions       Proved for A > 0, B = B T : Corollary 6.
+  Section 8: other degener-   Not covered: singular pencils, nonsemisimple collisions, θ and its sin-
+  ations; (8.5)–(8.7)         gularity pattern.
+
+
+Statement and computation coverage. The pinned Lean source .lean ﬁle contains the
+declaration
+      D5.S3.FluidDynamics.Solitons.
+      NambuKahanCremonaDecomposition.result
+
+
+                                                  5
+Its proposition states that for real positive-deﬁnite A, B satisfying (2) and h > 0, the lift
+(1) equals L2 C(L1 X) with L1 , L2 ∈ GL4 (C). The auxiliary declaration euler_top_identity
+proves (8) for complex Euler coeﬃcients with speciﬁed square roots; covariance proves (6) for
+a given simultaneous congruence. Its assembly constructs the conjugator internally; the public
+result asserts the two-projectivity factorization. The explicit conjugacy for symmetric B and
+h ̸= 0, and all Corollaries 2–6, have the written proofs above; the complex-pencil and collision
+extensions are statements of those written proofs. The accompanying verify.py checks the
+universal Euler cubic, determinant, cross-product, quartic, reversal and composition identities
+by exact polynomial arithmetic, as well as an exact nonorthogonal example. It also enumerates
+all eight sign points and twelve planes, veriﬁes their 48 incidences and their images under J,
+and checks the six net members and the collision formula through the ﬁrst four iterates.
+
+
+References
+[1] M. Graﬀeo and G. Gubbiotti, Growth and integrability of some birational maps in dimen-
+    sion three, Ann. Henri Poincaré 25 (2024), 1733–1793. doi:10.1007/s00023-023-01339-5.
+    Posing version: arXiv:2301.09129v2 (June 3, 2023), Remark 7.7, pp. 35–37. Earlier class-
+    identiﬁcation discussion: version 1 (January 22, 2023), Remark 7.7, pp. 34–35.
+
+[2] E. Celledoni, R. I. McLachlan, D. I. McLaren, B. Owren and G. R. W. Quispel, In-
+    tegrability properties of Kahan’s method, J. Phys. A: Math. Theor. 47 (2014), 365202.
+    doi:10.1088/1751-8113/47/36/365202; arXiv:1405.3740, Proposition 5.
+
+[3] J. Alonso and Y. B. Suris, Invariant volume form for 3D QRT maps, arXiv:2510.11468v1
+    (October 13, 2025), Sections 3–5.
+
+
+
+
+                                               6
+
